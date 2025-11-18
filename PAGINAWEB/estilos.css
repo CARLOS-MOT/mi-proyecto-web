@@ -1,0 +1,76 @@
+body {
+	background: radial-gradient(circle, #444444 0%, #000000 100%);
+	min-height:  100vh;
+	margin: 0;
+	font-family: Arial, sans-serif;
+	text-align: center;
+}
+
+h1 {
+	float: left;
+	font-size: 50px;
+	margin-left: 20px;
+	color: white;
+}
+
+p {
+	color: white;
+	font-size: 2.0rem;
+}
+
+h2 {
+	float: left;
+	font-size: 25px;
+	margin-left: 20px;
+	color: white;
+}
+
+ {
+	float: left;
+	font-size: 25px;
+	margin-left: 10px;
+	color: white;
+}
+
+h2 {
+	text-align: left;
+}
+
+/* subtitulos */
+h3 {
+	margin-top: 25px;
+	margin-bottom: 10px;
+}
+
+/* lista ordenada */
+ul {
+	margin-left: 30px;
+	color: white;
+}
+
+li {
+	margin-bottom: 10px;
+}
+
+/* subtitulo */
+h3 {
+	color: white;
+
+/* subtitulo */
+h2 {
+	margin-top: 50px;
+}
+
+/* subtitulo */
+h2 {
+	margin-left: 50px;
+}
+
+ul {
+   margin-left: 30px;
+   color: white;
+}
+
+li {
+   margin-bottom: 10px;
+}
